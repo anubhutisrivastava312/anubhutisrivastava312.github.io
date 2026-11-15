@@ -65,8 +65,8 @@
   .nav-link.active { @apply bg-primary-container text-white; }
   .tab-link { @apply flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-14 text-on-surface-variant text-label-sm transition-colors; }
   .tab-link.active { @apply text-primary font-bold; }
-  .reveal { @apply opacity-0 translate-y-4 transition duration-700 ease-out; }
-  .reveal.in { @apply opacity-100 translate-y-0; }
+  .reveal { @apply opacity-0 translate-y-4; transition: opacity .6s ease-out, transform .6s ease-out; }
+  .reveal.in { @apply opacity-100; transform: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -76,3 +76,133 @@
 }
 .animate-float { animation: float 5s ease-in-out infinite; }
 @keyframes float { 50% { transform: translateY(-6px); } }
+
+/* ---------- Hero collage ---------- */
+.hero-roles { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.hero-roles li { padding: 6px 14px; border-radius: 9999px; background: rgb(var(--sc-high)); color: rgb(var(--secondary)); font-weight: 600; font-size: 15px; }
+.hero-roles li.alt { color: rgb(var(--tertiary)); }
+/* Desktop: fan of tilted cards around the centred portrait */
+.collage { position: relative; width: 100%; max-width: 1080px; height: 430px; margin: 0 auto; }
+.collage-side { display: none; }
+.c-card { position: absolute; display: block; border-radius: 22px; overflow: hidden; background: rgb(var(--sc)); box-shadow: 0 24px 50px -18px rgb(0 0 0 / .45); transition: transform .35s ease; }
+.c-card:hover { z-index: 20; }
+.c-me   { width: 270px; height: 350px; left: calc(50% - 135px); top: 40px; transform: rotate(-2deg); z-index: 5; }
+.c-comp { width: 280px; height: 200px; left: calc(50% - 400px); top: 150px; transform: rotate(-4deg); z-index: 3; }
+.c-logi { width: 280px; height: 200px; left: calc(50% - 545px); top: 95px; transform: rotate(-8deg); z-index: 2; }
+.c-wa   { width: 280px; height: 200px; left: calc(50% + 160px); top: 120px; transform: rotate(6deg); z-index: 3; }
+.c-logi:hover { transform: rotate(-4deg) scale(1.04); }
+.c-comp:hover { transform: rotate(-2deg) scale(1.04); }
+.c-me:hover   { transform: rotate(0deg) scale(1.02); }
+.c-wa:hover   { transform: rotate(3deg) scale(1.04); }
+.c-me img, .c-logi img, .c-comp img, .c-wa img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.c-logi img { object-position: 0% center; }
+.c-logi .c-tag { left: 12px; right: auto; }
+.c-comp img { object-position: center top; }
+.c-wa img   { object-position: center 60%; }
+.c-tag { position: absolute; right: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 5px; padding: 6px 11px; border-radius: 9999px; background: rgb(var(--sc-lowest) / .95); color: rgb(var(--on-surface)); font-size: 12px; font-weight: 700; box-shadow: 0 6px 18px -8px rgb(0 0 0 / .45); }
+.c-hand { position: absolute; top: -2px; left: calc(50% + 110px); z-index: 6; margin: 0; font-family: 'Caveat', cursive; font-size: 34px; line-height: 1; color: rgb(var(--tertiary)); transform: rotate(-6deg); white-space: nowrap; }
+.c-hand svg { position: absolute; left: -26px; top: 22px; width: 36px; height: 44px; }
+.c-sticker { position: absolute; z-index: 8; left: calc(50% + 70px); top: 290px; width: 124px; height: 124px; border-radius: 9999px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 2px; background: linear-gradient(135deg, rgb(var(--primary-container)), rgb(var(--tertiary-container))); color: #fff; font-size: 12.5px; line-height: 1.2; transform: rotate(-10deg); box-shadow: 0 16px 34px -12px rgb(var(--tertiary-container) / .7); transition: transform .3s ease; }
+.c-sticker b { font-size: 13.5px; }
+.c-sticker .material-symbols-outlined { transform: rotate(45deg); margin-top: 4px; }
+.c-sticker:hover { transform: rotate(0deg) scale(1.06); }
+
+/* Prototype mocks */
+.mock { position: absolute; inset: 0; padding: 16px; display: flex; flex-direction: column; gap: 10px; font-size: 12px; color: #fff; }
+.mock-bar { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.mock-dot { width: 10px; height: 10px; border-radius: 9999px; background: #22d3ee; }
+.mock-dot.wa { background: #4ade80; }
+.mock-pill { margin-left: auto; padding: 2px 8px; border-radius: 9999px; background: rgb(255 255 255 / .15); font-size: 10px; }
+.mock-logi { background: linear-gradient(160deg, #1e1b4b, #4c1d95 60%, #0e7490); }
+.logi-steps { list-style: none; margin: 6px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; font-size: 9.5px; text-align: center; color: rgb(255 255 255 / .75); }
+.logi-steps li { display: flex; flex-direction: column; align-items: center; gap: 5px; position: relative; }
+.logi-steps li span { width: 16px; height: 16px; border-radius: 9999px; border: 2px solid rgb(255 255 255 / .4); }
+.logi-steps li.done span { background: #4ade80; border-color: #4ade80; }
+.logi-steps li.now span { background: #fbbf24; border-color: #fbbf24; box-shadow: 0 0 0 4px rgb(251 191 36 / .3); }
+.logi-steps li.now { color: #fff; font-weight: 700; }
+.logi-rows { display: flex; flex-direction: column; gap: 7px; margin-top: 4px; padding: 10px; border-radius: 10px; background: rgb(255 255 255 / .1); }
+.logi-rows i { display: block; height: 7px; border-radius: 9999px; background: rgb(255 255 255 / .35); }
+.mock-comp { background: linear-gradient(170deg, #831843, #db2777 55%, #f59e0b); padding: 18px 14px 40px; gap: 8px; }
+.phone-notch { width: 54px; height: 6px; border-radius: 9999px; background: rgb(0 0 0 / .35); margin: -6px auto 4px; }
+.comp-title { font-size: 17px; }
+.mock-comp small { color: rgb(255 255 255 / .8); font-size: 10.5px; }
+.comp-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.comp-chips span { padding: 3px 8px; border-radius: 9999px; background: rgb(255 255 255 / .2); font-size: 10px; }
+.comp-card { padding: 8px; border-radius: 10px; background: rgb(255 255 255 / .16); }
+.comp-bars { display: flex; align-items: flex-end; gap: 6px; height: 46px; margin-top: 6px; }
+.comp-bars i { flex: 1; border-radius: 4px 4px 0 0; background: rgb(255 255 255 / .7); }
+.comp-btn { margin-top: auto; padding: 7px; border-radius: 9999px; background: #fff; color: #9d174d; font-weight: 700; text-align: center; font-size: 11px; }
+.mock-wa { background: linear-gradient(160deg, #064e3b, #047857 60%, #134e4a); padding-bottom: 60px; }
+.wa-in, .wa-out { max-width: 78%; padding: 6px 10px; border-radius: 12px; font-size: 11.5px; }
+.wa-in { background: rgb(255 255 255 / .18); border-top-left-radius: 3px; }
+.wa-out { align-self: flex-end; background: #dcfce7; color: #064e3b; border-top-right-radius: 3px; }
+.wa-code { font-size: 10px; color: #bbf7d0; opacity: .85; }
+
+/* Tablet/phone: portrait first, then the cards in a tidy grid */
+@media (max-width: 1099px) {
+  .collage { height: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding-top: 44px; max-width: 680px; }
+  .c-card { position: relative; left: auto; top: auto; transform: none; width: 100%; height: auto; aspect-ratio: 8 / 5; }
+  .c-card:hover, .c-logi:hover, .c-comp:hover, .c-wa:hover { transform: translateY(-3px); }
+  .c-logi img, .c-comp img, .c-wa img { object-position: center; }
+  .c-me { order: -1; grid-column: 1 / -1; justify-self: center; width: min(280px, 78vw); aspect-ratio: 4 / 5; transform: rotate(-2deg); }
+  .c-me:hover { transform: rotate(0deg); }
+  .c-wa { grid-column: 1 / -1; justify-self: center; width: calc(50% - 7px); }
+  .c-hand { top: 2px; left: 50%; transform: translateX(-50%) rotate(-4deg); font-size: 28px; }
+  .c-hand svg { display: none; }
+  .c-sticker { top: calc(44px + min(280px, 78vw) * 1.25 - 70px); left: calc(50% + min(140px, 39vw) - 70px); width: 104px; height: 104px; font-size: 11px; }
+  .c-sticker b { font-size: 12px; }
+}
+@media (max-width: 639px) {
+  .collage { grid-template-columns: 1fr; }
+  .c-wa { width: 100%; }
+}
+@media (min-width: 1280px) {
+  .collage-side { display: block; position: absolute; left: -40px; top: 50%; transform: translateY(-50%) rotate(180deg); writing-mode: vertical-rl; white-space: nowrap; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: rgb(var(--outline)); }
+}
+@media (prefers-reduced-motion: reduce) { .c-card, .c-sticker { transition: none; } }
+
+/* ---------- Project collages (Selected work) ---------- */
+.pc { position: relative; width: 100%; max-width: 980px; height: 370px; margin: 0 auto; }
+.pc-card { position: absolute; margin: 0; border-radius: 18px; overflow: hidden; background: rgb(var(--sc)); box-shadow: 0 22px 44px -18px rgb(0 0 0 / .45); transition: transform .35s ease; }
+.pc-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pc-c { width: 520px; height: 325px; left: calc(50% - 260px); top: 22px; transform: rotate(-1deg); z-index: 3; }
+.pc-l { width: 340px; height: 212px; left: calc(50% - 480px); top: 110px; transform: rotate(-7deg); z-index: 2; }
+.pc-r { width: 340px; height: 212px; left: calc(50% + 140px); top: 110px; transform: rotate(7deg); z-index: 2; }
+.pc-c:hover { transform: rotate(0) scale(1.02); }
+.pc-l:hover { transform: rotate(-4deg) scale(1.04); z-index: 4; }
+.pc-r:hover { transform: rotate(4deg) scale(1.04); z-index: 4; }
+.pc-l .c-tag { left: 10px; right: auto; }
+@media (max-width: 899px) {
+  .pc { height: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .pc-card { position: relative; left: auto; top: auto; width: 100%; height: auto; aspect-ratio: 8 / 5; transform: none; }
+  .pc-c { order: -1; grid-column: 1 / -1; }
+  .pc-card:hover { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) { .pc-card { transition: none; } }
+
+/* ---------- Card polish: palette gradient frames + coloured glow shadows ---------- */
+.c-card, .pc-card { padding: 4px; }
+.c-card img, .pc-card img { border-radius: 18px; }
+.c-me   { background: linear-gradient(140deg, rgb(var(--primary-container)), rgb(var(--secondary-container)) 50%, rgb(var(--tertiary-container)));
+          box-shadow: 0 2px 6px rgb(0 0 0 / .12), 0 30px 60px -18px rgb(var(--primary-container) / .65), 0 10px 40px -10px rgb(var(--tertiary-container) / .35); }
+.c-logi, .pc-l { background: linear-gradient(140deg, rgb(var(--cyan)), rgb(var(--primary-container)));
+          box-shadow: 0 2px 6px rgb(0 0 0 / .12), 0 26px 50px -18px rgb(var(--cyan) / .6); }
+.c-comp, .pc-r { background: linear-gradient(140deg, rgb(var(--tertiary-container)), rgb(var(--secondary-container)));
+          box-shadow: 0 2px 6px rgb(0 0 0 / .12), 0 26px 50px -18px rgb(var(--tertiary-container) / .6); }
+.c-wa   { background: linear-gradient(140deg, rgb(var(--lime)), rgb(var(--cyan)));
+          box-shadow: 0 2px 6px rgb(0 0 0 / .12), 0 26px 50px -18px rgb(var(--lime) / .55); }
+.pc-c   { background: linear-gradient(140deg, rgb(var(--primary-container)), rgb(var(--secondary-container)) 50%, rgb(var(--tertiary-container)));
+          box-shadow: 0 2px 6px rgb(0 0 0 / .12), 0 34px 64px -20px rgb(var(--primary-container) / .6), 0 10px 40px -12px rgb(var(--tertiary-container) / .3); }
+.c-card:hover, .pc-card:hover { filter: saturate(1.08); }
+.c-me:hover   { box-shadow: 0 2px 6px rgb(0 0 0 / .12), 0 36px 70px -16px rgb(var(--primary-container) / .8), 0 12px 46px -8px rgb(var(--tertiary-container) / .45); }
+.c-logi:hover, .pc-l:hover { box-shadow: 0 2px 6px rgb(0 0 0 / .12), 0 32px 60px -14px rgb(var(--cyan) / .75); }
+.c-comp:hover, .pc-r:hover { box-shadow: 0 2px 6px rgb(0 0 0 / .12), 0 32px 60px -14px rgb(var(--tertiary-container) / .75); }
+.c-wa:hover   { box-shadow: 0 2px 6px rgb(0 0 0 / .12), 0 32px 60px -14px rgb(var(--lime) / .7); }
+.pc-c:hover   { box-shadow: 0 2px 6px rgb(0 0 0 / .12), 0 40px 74px -18px rgb(var(--primary-container) / .75), 0 12px 46px -10px rgb(var(--tertiary-container) / .4); }
+/* label chips pick up the card's accent */
+.c-tag { border: 1px solid rgb(var(--outline-variant)); backdrop-filter: none; }
+.c-logi .c-tag .material-symbols-outlined, .pc-l .c-tag .material-symbols-outlined { color: rgb(var(--cyan)); }
+.c-comp .c-tag .material-symbols-outlined, .pc-r .c-tag .material-symbols-outlined { color: rgb(var(--tertiary)); }
+.c-wa .c-tag .material-symbols-outlined { color: rgb(var(--lime)); }
+.pc-c .c-tag .material-symbols-outlined { color: rgb(var(--primary)); }
+.c-sticker { box-shadow: 0 0 0 4px rgb(var(--background)), 0 18px 40px -10px rgb(var(--tertiary-container) / .75); }

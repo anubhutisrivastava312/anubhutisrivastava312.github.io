@@ -19,8 +19,8 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=account_balance,alternate_email,architecture,arrow_downward,arrow_upward,assignment,bolt,build,calendar_month,check_circle,code_blocks,content_copy,conversion_path,dark_mode,description,fact_check,factory,folder_special,forum,insights,light_mode,local_shipping,location_on,mail,memory,menu,person,rocket_launch,school,send,speed,trending_down,troubleshoot,verified,work_history,workspace_premium&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=account_balance,alternate_email,apps,architecture,arrow_downward,arrow_upward,assignment,bolt,build,calendar_month,check_circle,code_blocks,content_copy,conversion_path,dark_mode,dashboard,description,fact_check,factory,folder_special,forum,insights,light_mode,local_shipping,location_on,mail,mark_email_read,memory,menu,person,rocket_launch,school,send,smartphone,speed,trending_down,troubleshoot,verified,web,work_history,workspace_premium&display=block" rel="stylesheet">
 <link href="styles.css" rel="stylesheet">
 </head>
 <body class="bg-background font-sans text-body-md text-on-surface antialiased selection:bg-primary-container selection:text-white">
@@ -67,64 +67,74 @@
   <div class="max-w-page mx-auto px-gutter-mobile lg:px-gutter">
 
     <!-- HERO -->
-    <section aria-label="Introduction" class="relative pt-space-lg pb-space-xl lg:py-16 flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-space-xl">
+    <section aria-label="Introduction" class="relative pt-space-lg pb-space-lg lg:pt-10 flex flex-col items-center gap-6">
       <div class="absolute -top-32 left-1/4 w-72 h-72 sm:w-96 sm:h-96 bg-primary-container/20 rounded-full blur-3xl pointer-events-none -z-10"></div>
       <div class="absolute top-1/3 -right-20 w-64 h-64 sm:w-80 sm:h-80 bg-tertiary-container/15 rounded-full blur-3xl pointer-events-none -z-10"></div>
 
-      <div class="flex flex-col items-start gap-space-md max-w-xl w-full">
-        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-high/80 backdrop-blur-md">
-          <span class="relative flex h-2 w-2">
-            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-lime opacity-75"></span>
-            <span class="relative inline-flex rounded-full h-2 w-2 bg-lime"></span>
-          </span>
-          <span class="text-label-sm sm:text-label-md font-semibold tracking-wide">Open to Associate Product Manager &amp; Project Manager roles</span>
-        </div>
-
-        <h1 class="text-headline-xl-mobile sm:text-headline-xl lg:text-[56px] lg:leading-[64px] font-extrabold tracking-tight">
-          Hi, I'm Anubhuti.<br>
-          I build <span class="bg-gradient-to-r from-primary via-secondary to-tertiary bg-clip-text text-transparent">products that ship.</span>
+      <div class="flex flex-col items-center text-center gap-4 max-w-3xl w-full">
+        <h1 class="text-headline-xl-mobile sm:text-headline-xl lg:text-[52px] lg:leading-[60px] font-extrabold tracking-tight">
+          Hi, I'm Anubhuti.<br>I build <span class="bg-gradient-to-r from-primary via-secondary to-tertiary bg-clip-text text-transparent">products that ship.</span>
         </h1>
 
-        <div class="flex items-center gap-x-2 gap-y-1 flex-wrap text-body-lg sm:text-title-md font-semibold text-secondary">
-          <span>Associate Product Manager</span><span class="text-outline">•</span>
-          <span>Project Manager</span><span class="text-outline">•</span>
-          <span class="text-tertiary">Ex-Software Engineer</span>
-        </div>
+        <ul class="hero-roles" aria-label="Roles">
+          <li>Associate Product Manager / Business Analyst</li>
+          <li>Project Manager</li>
+          <li class="alt">Ex-Software Engineer</li>
+        </ul>
 
-        <p class="text-body-lg text-on-surface-variant">
-          <strong class="text-on-surface">Looking for a product or project manager? You're in the right place.</strong>
-          I turn user and business problems into clear product requirements, run delivery until features are released, and speak engineering fluently.
+        <p class="text-body-lg text-on-surface-variant max-w-2xl">
+          I turn user and business problems into clear requirements, run delivery until features are released, and speak engineering fluently.
         </p>
 
-        <div class="flex flex-wrap items-center gap-space-sm sm:gap-space-md pt-space-xs w-full">
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-1 w-full">
           <a class="btn-grad flex-1 sm:flex-none" href="#work">View my work <span class="material-symbols-outlined text-[18px]">arrow_downward</span></a>
           <a class="btn-soft flex-1 sm:flex-none" href="#contact">Contact me <span class="material-symbols-outlined text-[18px]">mail</span></a>
-        </div>
-        <div class="flex items-center gap-2 flex-wrap">
-          <a aria-label="LinkedIn" href="https://www.linkedin.com/in/anubhutisrivastava03/" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-colors">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-          </a>
-          <a aria-label="Email" href="mailto:anubhutisrivastava312@gmail.com" class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-tertiary hover:bg-surface-container-highest transition-colors">
-            <span class="material-symbols-outlined text-[20px]">alternate_email</span>
-          </a>
-          <span class="inline-flex items-center gap-1 pl-2 text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-[18px] text-primary">location_on</span>Lucknow, India</span>
+          <span class="flex items-center gap-2">
+            <a aria-label="LinkedIn" href="https://www.linkedin.com/in/anubhutisrivastava03/" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a aria-label="Email" href="mailto:anubhutisrivastava312@gmail.com" class="w-11 h-11 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-tertiary hover:bg-surface-container-highest transition-colors">
+              <span class="material-symbols-outlined text-[22px] text-tertiary">mark_email_read</span>
+            </a>
+          </span>
         </div>
       </div>
 
-      <div class="relative w-full max-w-[300px] sm:max-w-[380px] lg:max-w-[420px] mx-auto lg:mx-0">
-        <div class="absolute inset-0 bg-gradient-to-tr from-primary-container via-secondary-container to-tertiary-container rounded-3xl blur-2xl opacity-40 -rotate-3 scale-95"></div>
-        <div class="relative w-full aspect-[4/5] rounded-3xl overflow-hidden bg-surface-container shadow-2xl">
-          <img src="profile.jpg" alt="Portrait of Anubhuti Srivastava" class="w-full h-full object-cover object-top" width="420" height="525" fetchpriority="high">
-          <div class="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent"></div>
-        </div>
-        <div class="absolute -top-4 -left-4 sm:-left-8 bg-surface-container-highest/90 backdrop-blur-xl px-3 py-2.5 sm:px-4 sm:py-3 rounded-2xl shadow-xl flex items-center gap-3 animate-float">
-          <span class="w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-cyan"><span class="material-symbols-outlined text-[20px]">trending_down</span></span>
-          <span><b class="block text-title-md sm:text-headline-sm font-bold leading-tight">~25%</b><span class="text-label-sm text-on-surface-variant">fewer delivery delays</span></span>
-        </div>
-        <div class="absolute -bottom-4 -right-3 sm:-right-6 bg-surface-container-highest/90 backdrop-blur-xl px-3 py-2.5 sm:px-4 sm:py-3 rounded-2xl shadow-xl flex items-center gap-3">
-          <span class="w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-lime"><span class="material-symbols-outlined text-[20px]">rocket_launch</span></span>
-          <span><b class="block text-title-md sm:text-headline-sm font-bold leading-tight">2 products</b><span class="text-label-sm text-on-surface-variant">taken to release</span></span>
-        </div>
+      <!-- COLLAGE: portrait in the centre, illustrative prototypes of my projects around it -->
+      <div class="collage" aria-label="My photo and illustrative prototypes of my projects">
+        <span class="collage-side" aria-hidden="true">Products that ship on time</span>
+
+        <!-- LogiVerse -->
+        <a href="#work" class="c-card c-logi">
+          <img src="assets/mock-logiverse.webp" alt="Mockup of LogiVerse, a logistics and supply chain platform" width="1000" height="611" loading="eager">
+          <span class="c-tag"><span class="material-symbols-outlined text-[16px]">local_shipping</span>LogiVerse</span>
+        </a>
+
+        <!-- Pathwise -->
+        <a href="#work" class="c-card c-comp">
+          <img src="assets/mock-pathwise.webp" alt="Mockup of the Pathwise home page with rank predictor, college predictor, coach sessions and live webinars" width="1000" height="611" loading="eager">
+          <span class="c-tag"><span class="material-symbols-outlined text-[16px]">school</span>Pathwise</span>
+        </a>
+
+        <!-- Portrait -->
+        <figure class="c-card c-me">
+          <img src="profile.jpg" alt="Portrait of Anubhuti Srivastava" width="420" height="525" fetchpriority="high">
+        </figure>
+        <p class="c-hand" aria-hidden="true">That's me!
+          <svg viewBox="0 0 60 70" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M10 4c-6 22 0 44 30 58"/><path d="M28 62l13 1-5-12"/></svg>
+        </p>
+
+        <!-- Sticker -->
+        <a href="#work" class="c-sticker">
+          <span>Clear specs.</span><b>On-time releases.</b>
+          <span class="material-symbols-outlined text-[22px]">arrow_upward</span>
+        </a>
+
+        <!-- WhatsApp integration -->
+        <a href="#work" class="c-card c-wa">
+          <img src="assets/mock-whatsapp.webp" alt="Mockup of a WhatsApp Business automation console with conversations, delivery stats and an auto-reply flow" width="1000" height="625" loading="eager">
+          <span class="c-tag"><span class="material-symbols-outlined text-[16px]">forum</span>WhatsApp automation</span>
+        </a>
       </div>
     </section>
 
@@ -174,18 +184,19 @@
       <div class="grid lg:grid-cols-[1fr_1.15fr] gap-space-lg lg:gap-12 reveal">
         <div class="flex flex-col gap-2">
           <span class="eyebrow">About me</span>
-          <h2 class="text-headline-lg-mobile sm:text-headline-lg">Product thinking, backed by delivery and code.</h2>
+          <h2 class="text-headline-lg-mobile sm:text-headline-lg">I turn business problems into products that ship on time and grow.</h2>
           <div class="grid grid-cols-2 gap-3 mt-space-md">
-            <div class="p-3 rounded-xl bg-surface-container-low"><small class="block text-label-sm text-outline uppercase tracking-wider">Location</small><strong class="text-body-md">Lucknow, India</strong></div>
-            <div class="p-3 rounded-xl bg-surface-container-low"><small class="block text-label-sm text-outline uppercase tracking-wider">Looking for</small><strong class="text-body-md">APM &amp; PM roles</strong></div>
+            <div class="p-3 rounded-xl bg-surface-container-low"><small class="block text-label-sm text-outline uppercase tracking-wider">I deliver</small><strong class="text-body-md">Value-driven products</strong></div>
+            <div class="p-3 rounded-xl bg-surface-container-low"><small class="block text-label-sm text-outline uppercase tracking-wider">Track record</small><strong class="text-body-md">~25% fewer delays</strong></div>
             <div class="p-3 rounded-xl bg-surface-container-low"><small class="block text-label-sm text-outline uppercase tracking-wider">Domains</small><strong class="text-body-md">Logistics, EdTech, B2B SaaS</strong></div>
-            <div class="p-3 rounded-xl bg-surface-container-low"><small class="block text-label-sm text-outline uppercase tracking-wider">Education</small><strong class="text-body-md">MCA, BCA</strong></div>
+            <div class="p-3 rounded-xl bg-surface-container-low"><small class="block text-label-sm text-outline uppercase tracking-wider">My edge</small><strong class="text-body-md">Product + engineering</strong></div>
           </div>
         </div>
         <div class="flex flex-col gap-space-md text-body-lg text-on-surface-variant">
-          <p>I'm an <b class="text-on-surface">Associate Product Manager</b> on LogiVerse, an end-to-end logistics and supply chain platform where every party in a shipment works on one shared record. I find where users' workflows break and turn that into PRDs, user stories and acceptance criteria, then work with design, engineering and QA until the feature is released.</p>
-          <p>Before that, as a <b class="text-on-surface">Technical Program Manager</b> at Careers360, I took 2 products from planning to release with 2 cross-functional teams, and caught risks early enough to cut delays by about 25%.</p>
-          <p>I started as a <b class="text-on-surface">software engineer</b> building REST APIs and WhatsApp integrations in Python and FastAPI. That's why developers trust my requirements and my timelines.</p>
+          <p>Great products don't come from long feature lists. They come from <b class="text-on-surface">understanding the real problem</b>, the user's pain and the business goal, and building only what moves both forward. That's what I bring to every team I work with.</p>
+          <p>I dig into how users actually work, find where workflows break and where value is leaking, and turn that into <b class="text-on-surface">clear requirements your team can build on without guesswork</b>: PRDs, user stories and acceptance criteria tied to business outcomes.</p>
+          <p>Then I make sure it <b class="text-on-surface">ships on time</b>. I plan delivery, spot risks before they become delays and keep design, engineering, QA and stakeholders moving together. With a background in software engineering, I speak your developers' language, so trade-offs get settled fast and timelines stay realistic.</p>
+          <p>The result: <b class="text-on-surface">products that customers adopt, teams that ship with confidence and a business that grows</b>.</p>
         </div>
       </div>
 
@@ -193,24 +204,24 @@
         <div class="reveal p-space-lg rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all flex flex-col justify-between gap-space-md shadow-md hover:-translate-y-1">
           <div class="flex flex-col gap-space-sm">
             <div class="w-12 h-12 rounded-xl bg-primary-container/20 text-primary flex items-center justify-center"><span class="material-symbols-outlined text-[28px]">insights</span></div>
-            <h3 class="text-title-md font-bold">Associate Product Manager</h3>
-            <p class="text-on-surface-variant">Problem discovery, PRDs, user stories, workflow design and feature prioritisation for a logistics platform.</p>
+            <h3 class="text-title-md font-bold">Build the right product</h3>
+            <p class="text-on-surface-variant">I uncover what users and the business really need, then prioritise the features that add the most value, so effort goes where it pays off.</p>
           </div>
           <div class="flex flex-wrap gap-1.5"><span class="chip !text-lime">Discovery</span><span class="chip">PRDs</span><span class="chip">User stories</span></div>
         </div>
         <div class="reveal p-space-lg rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all flex flex-col justify-between gap-space-md shadow-md hover:-translate-y-1">
           <div class="flex flex-col gap-space-sm">
             <div class="w-12 h-12 rounded-xl bg-secondary-container/30 text-secondary flex items-center justify-center"><span class="material-symbols-outlined text-[28px]">conversion_path</span></div>
-            <h3 class="text-title-md font-bold">Project Manager</h3>
-            <p class="text-on-surface-variant">Agile delivery, sprint planning, risk and dependency management, and stakeholder updates through to release.</p>
+            <h3 class="text-title-md font-bold">Ship it on time</h3>
+            <p class="text-on-surface-variant">Agile planning, early risk and dependency management and clear stakeholder updates keep releases predictable and deadlines met.</p>
           </div>
           <div class="flex flex-wrap gap-1.5"><span class="chip !text-cyan">Scrum &amp; sprints</span><span class="chip">Jira</span><span class="chip">Risk management</span></div>
         </div>
         <div class="reveal p-space-lg rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all flex flex-col justify-between gap-space-md shadow-md hover:-translate-y-1">
           <div class="flex flex-col gap-space-sm">
             <div class="w-12 h-12 rounded-xl bg-tertiary-container/30 text-tertiary flex items-center justify-center"><span class="material-symbols-outlined text-[28px]">code_blocks</span></div>
-            <h3 class="text-title-md font-bold">Ex-Software Engineer</h3>
-            <p class="text-on-surface-variant">REST APIs in Python and FastAPI, MongoDB and technical specs, so I understand trade-offs and feasibility.</p>
+            <h3 class="text-title-md font-bold">Bridge business and tech</h3>
+            <p class="text-on-surface-variant">Hands-on engineering experience means feasible specs, faster trade-off decisions and requirements developers trust.</p>
           </div>
           <div class="flex flex-wrap gap-1.5"><span class="chip !text-tertiary">Python &amp; FastAPI</span><span class="chip">REST APIs</span><span class="chip">MongoDB</span></div>
         </div>
@@ -252,24 +263,13 @@
       </div>
 
       <!-- Case 1 -->
-      <article class="reveal p-space-md sm:p-space-lg lg:p-space-xl rounded-2xl bg-surface-container-low flex flex-col lg:flex-row gap-space-lg shadow-lg">
-        <div class="w-full lg:w-5/12 lg:self-start lg:sticky lg:top-24 bg-surface-container-lowest p-space-md rounded-xl flex flex-col gap-3 shadow-inner" aria-hidden="true">
-          <div class="flex items-center justify-between gap-2">
-            <div class="flex items-center gap-2 min-w-0">
-              <span class="w-2.5 h-2.5 rounded-full bg-tertiary-container shrink-0"></span><span class="w-2.5 h-2.5 rounded-full bg-secondary shrink-0"></span><span class="w-2.5 h-2.5 rounded-full bg-lime shrink-0"></span>
-              <span class="text-label-sm text-outline ml-2 truncate">Shipment #SHP-24817 · shared record</span>
-            </div>
-            <span class="px-2 py-0.5 rounded-full bg-lime/20 text-lime text-label-sm shrink-0">Live</span>
-          </div>
-          <div class="text-label-sm text-on-surface-variant">Every party works on the same record:</div>
-          <div class="p-2.5 rounded-lg bg-surface-container flex items-center gap-2.5"><span class="material-symbols-outlined text-cyan text-[20px]">factory</span><span class="flex-1 min-w-0"><span class="block text-label-md font-semibold">Shipper</span><span class="block text-label-sm text-on-surface-variant truncate">Shared invoice &amp; packing list</span></span><span class="text-label-sm text-lime font-bold">Done</span></div>
-          <div class="p-2.5 rounded-lg bg-surface-container flex items-center gap-2.5"><span class="material-symbols-outlined text-cyan text-[20px]">local_shipping</span><span class="flex-1 min-w-0"><span class="block text-label-md font-semibold">Transporter</span><span class="block text-label-sm text-on-surface-variant truncate">Picked up cargo, shared delivery note</span></span><span class="text-label-sm text-lime font-bold">Done</span></div>
-          <div class="p-2.5 rounded-lg bg-surface-container flex items-center gap-2.5"><span class="material-symbols-outlined text-cyan text-[20px]">fact_check</span><span class="flex-1 min-w-0"><span class="block text-label-md font-semibold">Surveyor</span><span class="block text-label-sm text-on-surface-variant truncate">Inspection report uploaded</span></span><span class="text-label-sm text-lime font-bold">Done</span></div>
-          <div class="p-2.5 rounded-lg bg-surface-container flex items-center gap-2.5"><span class="material-symbols-outlined text-cyan text-[20px]">account_balance</span><span class="flex-1 min-w-0"><span class="block text-label-md font-semibold">Customs broker</span><span class="block text-label-sm text-on-surface-variant truncate">Filing customs declaration</span></span><span class="text-label-sm text-secondary font-bold">In progress</span></div>
-          <div class="p-2.5 rounded-lg bg-surface-container flex items-center gap-2.5"><span class="material-symbols-outlined text-cyan text-[20px]">person</span><span class="flex-1 min-w-0"><span class="block text-label-md font-semibold">Consignee</span><span class="block text-label-sm text-on-surface-variant truncate">Tracking status and documents</span></span><span class="text-label-sm text-outline font-bold">Viewing</span></div>
-          <div class="text-label-sm text-outline flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">description</span>Documents shared once, visible to every party · sample screen</div>
+      <article class="reveal p-space-md sm:p-space-lg lg:p-space-xl rounded-2xl bg-surface-container-low flex flex-col gap-space-lg shadow-lg">
+        <div class="pc" role="group" aria-label="Project screens">
+          <figure class="pc-card pc-l"><img src="assets/mock-logiverse.webp" alt="LogiVerse landing page mockup" width="1000" height="611" loading="lazy" decoding="async"><figcaption class="c-tag"><span class="material-symbols-outlined text-[16px]">web</span>Landing page</figcaption></figure>
+          <figure class="pc-card pc-r"><img src="assets/work-logiverse-app.webp" alt="LogiVerse transporter app: confirm pickup and share the delivery note with every party" width="1000" height="625" loading="lazy" decoding="async"><figcaption class="c-tag"><span class="material-symbols-outlined text-[16px]">smartphone</span>Transporter app</figcaption></figure>
+          <figure class="pc-card pc-c"><img src="assets/work-logiverse.webp" alt="LogiVerse shipment dashboard: five parties on one shared record with shared documents" width="1200" height="750" loading="lazy" decoding="async"><figcaption class="c-tag"><span class="material-symbols-outlined text-[16px]">dashboard</span>Shipment dashboard</figcaption></figure>
         </div>
-        <div class="w-full lg:w-7/12 flex flex-col gap-space-md">
+        <div class="w-full max-w-4xl mx-auto flex flex-col gap-space-md">
           <div class="flex flex-wrap items-center gap-2"><span class="px-2.5 py-0.5 rounded-full bg-surface-container-highest text-primary text-label-sm uppercase">Product management</span><span class="text-label-sm text-outline">Logistics &amp; supply chain · Thrymr Software</span></div>
           <h3 class="text-headline-sm sm:text-headline-md font-bold">LogiVerse: one shared platform for every party in a shipment</h3>
           <p class="text-on-surface-variant">LogiVerse is an ecosystem for end-to-end logistics and supply chain operations. It isn't just a document tool. Everyone involved in a shipment, from shippers and transporters to surveyors, customs brokers and consignees, comes to the same platform, does their own part of the job and shares documents with the other parties, all on one shared shipment record.</p>
@@ -290,25 +290,20 @@
       </article>
 
       <!-- Case 2 -->
-      <article class="reveal p-space-md sm:p-space-lg lg:p-space-xl rounded-2xl bg-surface-container-low flex flex-col lg:flex-row gap-space-lg shadow-lg">
-        <div class="w-full lg:w-5/12 lg:self-start lg:sticky lg:top-24 bg-surface-container-lowest p-space-md rounded-xl flex flex-col gap-3 shadow-inner" aria-hidden="true">
-          <div class="flex items-center justify-between gap-2"><span class="text-label-sm text-outline">Companion · student home</span><span class="px-2 py-0.5 rounded-full bg-lime/20 text-lime text-label-sm">Released on time</span></div>
-          <div class="flex flex-wrap gap-1.5 text-label-sm"><span class="px-2 py-0.5 rounded-full bg-primary-container text-white">After Class 12</span><span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Any field</span><span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">India &amp; abroad</span></div>
-          <div class="grid grid-cols-2 gap-2">
-            <div class="p-3 rounded-lg bg-surface-container"><div class="flex items-center gap-1.5 text-label-sm text-on-surface-variant"><span class="material-symbols-outlined text-cyan text-[18px]">insights</span>Rank predictor</div><div class="text-headline-sm font-bold mt-1">4,820</div><div class="text-label-sm text-outline">Predicted rank</div></div>
-            <div class="p-3 rounded-lg bg-surface-container"><div class="flex items-center gap-1.5 text-label-sm text-on-surface-variant"><span class="material-symbols-outlined text-cyan text-[18px]">school</span>College predictor</div><div class="text-headline-sm font-bold text-secondary mt-1">27</div><div class="text-label-sm text-outline">Colleges matched</div></div>
-          </div>
-          <div class="p-2.5 rounded-lg bg-surface-container flex items-center gap-2.5"><span class="material-symbols-outlined text-cyan text-[20px]">forum</span><span class="flex-1 min-w-0"><span class="block text-label-md font-semibold">Talk to a coach</span><span class="block text-label-sm text-on-surface-variant truncate">1:1 counselling session · Sat, 5 PM</span></span><span class="text-label-sm text-lime font-bold">Booked</span></div>
-          <div class="p-2.5 rounded-lg bg-surface-container flex items-center gap-2.5"><span class="material-symbols-outlined text-cyan text-[20px]">calendar_month</span><span class="flex-1 min-w-0"><span class="block text-label-md font-semibold">Webinar</span><span class="block text-label-sm text-on-surface-variant truncate">Studying abroad: what to know</span></span><span class="text-label-sm text-secondary font-bold">Enrolled</span></div>
-          <div class="text-label-sm text-outline flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">school</span>Career guidance app · sample screen</div>
+      <article class="reveal p-space-md sm:p-space-lg lg:p-space-xl rounded-2xl bg-surface-container-low flex flex-col gap-space-lg shadow-lg">
+        <div class="pc" role="group" aria-label="Project screens">
+          <figure class="pc-card pc-l"><img src="assets/mock-pathwise.webp" alt="Pathwise home page mockup with predictors, coach sessions and webinars" width="1000" height="611" loading="lazy" decoding="async"><figcaption class="c-tag"><span class="material-symbols-outlined text-[16px]">web</span>Home page</figcaption></figure>
+          <figure class="pc-card pc-r"><img src="assets/work-pathwise-app.webp" alt="Pathwise app screens: rank and college predictor, coach booking and webinars" width="1000" height="625" loading="lazy" decoding="async"><figcaption class="c-tag"><span class="material-symbols-outlined text-[16px]">smartphone</span>Student app</figcaption></figure>
+          <figure class="pc-card pc-c"><img src="assets/work-pathwise.webp" alt="Pathwise features grid and mobile view" width="1200" height="750" loading="lazy" decoding="async"><figcaption class="c-tag"><span class="material-symbols-outlined text-[16px]">apps</span>Features &amp; mobile</figcaption></figure>
         </div>
-        <div class="w-full lg:w-7/12 flex flex-col gap-space-md">
+        <div class="w-full max-w-4xl mx-auto flex flex-col gap-space-md">
           <div class="flex flex-wrap items-center gap-2"><span class="px-2.5 py-0.5 rounded-full bg-surface-container-highest text-secondary text-label-sm uppercase">Project management</span><span class="text-label-sm text-outline">EdTech · Careers360</span></div>
-          <h3 class="text-headline-sm sm:text-headline-md font-bold">Companion: a career guide and coach for every student after Class 12</h3>
-          <p class="text-on-surface-variant">Choosing a college after Class 12 is one of the biggest decisions a student makes. <b class="text-on-surface">Companion works like a personal guide and coach</b>. It helps students pick a career and a college that suit them, in India or abroad, and gives them data, expert advice and learning in one app.</p>
+          <h3 class="text-headline-sm sm:text-headline-md font-bold">Pathwise: a career guide and coach for every student after Class 12</h3>
+          <p class="text-on-surface-variant">Choosing a college after Class 12 is one of the biggest decisions a student makes. <b class="text-on-surface">Pathwise works like a personal guide and coach</b>. It helps students pick a career and a college that suit them, in India or abroad, and gives them data, expert advice and learning in one app.</p>
+          <p class="text-label-sm text-outline italic -mt-2">Product name changed for confidentiality.</p>
           <div class="flex flex-col gap-2">
             <span class="text-label-md text-secondary font-bold uppercase">Who it's for</span>
-            <p class="text-on-surface-variant">Any student who has finished Class 12, whatever field they want to choose. Whether a student is heading into engineering, medicine, management, law, design or any other stream, Companion helps them find the right career path and college, in India or abroad.</p>
+            <p class="text-on-surface-variant">Any student who has finished Class 12, whatever field they want to choose. Whether a student is heading into engineering, medicine, management, law, design or any other stream, Pathwise helps them find the right career path and college, in India or abroad.</p>
             <div class="flex flex-wrap gap-2"><span class="chip">Engineering</span><span class="chip">Medicine</span><span class="chip">Management</span><span class="chip">Law</span><span class="chip">Design</span><span class="chip">Commerce</span><span class="chip">Science</span><span class="chip">Arts &amp; humanities</span><span class="chip">Study abroad</span></div>
           </div>
           <div class="flex flex-col gap-2">
@@ -316,7 +311,7 @@
             <p class="text-on-surface-variant">After Class 12, students and parents have a lot of questions: <i>Which field is right for me? Which colleges can I get into? Should I study in India or abroad? Who can I trust for advice?</i> The answers are spread across websites, coaching centres and word of mouth, so families often decide with guesswork.</p>
           </div>
           <div class="flex flex-col gap-2">
-            <span class="text-label-md text-primary font-bold uppercase">How Companion helps</span>
+            <span class="text-label-md text-primary font-bold uppercase">How Pathwise helps</span>
             <ul class="grid sm:grid-cols-2 gap-2">
               <li class="p-3 rounded-xl bg-surface-container flex flex-col gap-1"><span class="text-label-sm text-tertiary font-bold">Rank predictor</span><span class="text-label-md text-on-surface-variant">For entrance exams, the student enters their performance and gets an estimate of their likely rank, so they know where they stand early.</span></li>
               <li class="p-3 rounded-xl bg-surface-container flex flex-col gap-1"><span class="text-label-sm text-cyan font-bold">College predictor</span><span class="text-label-md text-on-surface-variant">Using that rank and the student's profile, it shows colleges in India and abroad where they have a realistic chance.</span></li>
@@ -353,17 +348,13 @@
       </article>
 
       <!-- Case 3 -->
-      <article class="reveal p-space-md sm:p-space-lg lg:p-space-xl rounded-2xl bg-surface-container-low flex flex-col lg:flex-row gap-space-lg shadow-lg">
-        <div class="w-full lg:w-5/12 bg-surface-container-lowest p-space-md rounded-xl flex flex-col gap-3 shadow-inner" aria-hidden="true">
-          <div class="flex items-center justify-between"><span class="text-label-sm text-outline">WhatsApp channel</span><span class="px-2 py-0.5 rounded-full bg-tertiary-container/40 text-tertiary text-label-sm">Engagement platform</span></div>
-          <div class="flex flex-col gap-2 text-label-md">
-            <div class="self-start max-w-[80%] px-3 py-2 rounded-2xl rounded-bl-sm bg-surface-container">Hi! Is my order shipped yet?</div>
-            <div class="self-end max-w-[80%] px-3 py-2 rounded-2xl rounded-br-sm bg-primary-container text-white">Yes, it's on the way. Track it here: #ORD-2291</div>
-            <div class="self-start max-w-[80%] px-3 py-2 rounded-2xl rounded-bl-sm bg-surface-container">Great, thanks!</div>
-          </div>
-          <div class="p-3 rounded-lg bg-surface-container font-mono text-label-sm leading-5">POST /whatsapp/messages <span class="text-lime">→ 200 OK</span><br><span class="text-outline">auth · validate · transform · send</span></div>
+      <article class="reveal p-space-md sm:p-space-lg lg:p-space-xl rounded-2xl bg-surface-container-low flex flex-col gap-space-lg shadow-lg">
+        <div class="pc" role="group" aria-label="Project screens">
+          <figure class="pc-card pc-l"><img src="assets/mock-whatsapp.webp" alt="WhatsApp Business automation console mockup" width="1000" height="625" loading="lazy" decoding="async"><figcaption class="c-tag"><span class="material-symbols-outlined text-[16px]">dashboard</span>Console</figcaption></figure>
+          <figure class="pc-card pc-r"><img src="assets/work-whatsapp-landing.webp" alt="WhatsApp automation landing page mockup" width="1000" height="611" loading="lazy" decoding="async"><figcaption class="c-tag"><span class="material-symbols-outlined text-[16px]">web</span>Landing page</figcaption></figure>
+          <figure class="pc-card pc-c"><img src="assets/work-whatsapp.webp" alt="FastAPI endpoint sending WhatsApp Business messages, with the customer chat on a phone" width="1200" height="750" loading="lazy" decoding="async"><figcaption class="c-tag"><span class="material-symbols-outlined text-[16px]">code_blocks</span>API &amp; chat</figcaption></figure>
         </div>
-        <div class="w-full lg:w-7/12 flex flex-col gap-space-md">
+        <div class="w-full max-w-4xl mx-auto flex flex-col gap-space-md">
           <div class="flex flex-wrap items-center gap-2"><span class="px-2.5 py-0.5 rounded-full bg-surface-container-highest text-tertiary text-label-sm uppercase">Software engineering</span><span class="text-label-sm text-outline">SaaS · MakunaiGlobal</span></div>
           <h3 class="text-headline-sm sm:text-headline-md font-bold">WhatsApp Business integration for an engagement platform</h3>
           <div class="flex flex-col gap-2">
@@ -400,7 +391,7 @@
         <div class="reveal relative flex flex-col gap-2 bg-surface-container-low p-space-md sm:p-space-lg rounded-2xl">
           <div class="absolute -left-[23px] lg:-left-[27px] top-7 w-4 h-4 rounded-full bg-secondary-container ring-4 ring-background"></div>
           <div class="flex flex-wrap items-start justify-between gap-2">
-            <div><h3 class="text-title-md font-bold">Technical Program Manager</h3><div class="text-secondary font-semibold">Careers360</div><div class="text-label-md text-outline">Companion: career and college guide for students after Class 12</div></div>
+            <div><h3 class="text-title-md font-bold">Technical Program Manager</h3><div class="text-secondary font-semibold">Careers360</div><div class="text-label-md text-outline">Pathwise: career and college guide for students after Class 12</div></div>
             <span class="px-3 py-1 rounded-full bg-surface-container-highest text-label-sm">Mar 2026 – Jun 2026</span>
           </div>
           <ul class="list-disc pl-5 text-on-surface-variant space-y-1 pt-1 marker:text-secondary">
@@ -469,7 +460,7 @@
         <div class="relative flex flex-col items-center gap-space-sm max-w-2xl">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-[#C4F86D] text-label-sm backdrop-blur-md"><span class="w-2 h-2 rounded-full bg-[#C4F86D]"></span>Available for new opportunities</div>
           <h2 class="text-headline-xl-mobile sm:text-headline-xl lg:text-[44px] font-extrabold tracking-tight">Let's build something useful together.</h2>
-          <p class="text-body-lg text-white/80">I'm open to Associate Product Manager and Project Manager roles. Email or LinkedIn is the best way to reach me.</p>
+          <p class="text-body-lg text-white/80">I'm open to Associate Product Manager, Business/Product Analyst and Project Manager roles. Email or LinkedIn is the best way to reach me.</p>
         </div>
         <div class="relative flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center justify-center gap-3 sm:gap-space-md w-full">
           <button id="copyEmail" type="button" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white text-[#4c1d95] font-semibold shadow-lg hover:scale-105 transition-transform min-w-0">
@@ -478,7 +469,7 @@
           <a href="https://www.linkedin.com/in/anubhutisrivastava03/" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 backdrop-blur-md font-semibold hover:bg-white/20 hover:scale-105 transition-all">
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>Connect on LinkedIn
           </a>
-          <a href="mailto:anubhutisrivastava312@gmail.com" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 backdrop-blur-md font-semibold hover:bg-white/20 hover:scale-105 transition-all">
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=anubhutisrivastava312@gmail.com" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 backdrop-blur-md font-semibold hover:bg-white/20 hover:scale-105 transition-all">
             <span class="material-symbols-outlined text-[20px]">send</span>Send email
           </a>
         </div>
