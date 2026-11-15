@@ -48,7 +48,7 @@
     color-scheme: dark;
   }
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-  html, body { overflow-x: clip; }
+  html, body { overflow-x: hidden; overflow-x: clip; } /* hidden = fallback for iOS Safari below 16 */
   .material-symbols-outlined {
     font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
     line-height: 1; user-select: none;
@@ -149,7 +149,7 @@
   .c-wa { grid-column: 1 / -1; justify-self: center; width: calc(50% - 7px); }
   .c-hand { top: 2px; left: 50%; transform: translateX(-50%) rotate(-4deg); font-size: 28px; }
   .c-hand svg { display: none; }
-  .c-sticker { top: calc(44px + min(280px, 78vw) * 1.25 - 70px); left: calc(50% + min(140px, 39vw) - 70px); width: 104px; height: 104px; font-size: 11px; }
+  .c-sticker { top: calc(44px + min(280px, 78vw) * 1.25 - 112px); left: calc(50% + min(140px, 39vw) - 92px); width: 104px; height: 104px; font-size: 11px; }
   .c-sticker b { font-size: 12px; }
 }
 @media (max-width: 639px) {
@@ -206,3 +206,25 @@
 .c-wa .c-tag .material-symbols-outlined { color: rgb(var(--lime)); }
 .pc-c .c-tag .material-symbols-outlined { color: rgb(var(--primary)); }
 .c-sticker { box-shadow: 0 0 0 4px rgb(var(--background)), 0 18px 40px -10px rgb(var(--tertiary-container) / .75); }
+
+/* ---------- Phone polish ---------- */
+@media (max-width: 479px) {
+  .hero-roles { gap: 6px; }
+  .hero-roles li { font-size: 13px; padding: 5px 11px; }
+}
+@media (max-width: 899px) {
+  .pc-l .c-tag, .pc-r .c-tag { font-size: 10.5px; padding: 4px 8px; gap: 3px; right: 6px; bottom: 6px; }
+  .pc-l .c-tag { left: 6px; right: auto; }
+  .pc-l .c-tag .material-symbols-outlined, .pc-r .c-tag .material-symbols-outlined { font-size: 13px !important; }
+}
+/* iPhone home-indicator space below the footer when the bottom tab bar is shown */
+@media (max-width: 767px) { footer { padding-bottom: calc(1rem + env(safe-area-inset-bottom)); } }
+/* comfortable tap size for the footer links on touch screens */
+@media (max-width: 1023px) { footer .nav-link { display: inline-flex; align-items: center; min-height: 44px; padding-left: 14px; padding-right: 14px; } }
+/* very narrow phones (iPhone SE, 320px): keep the contact buttons inside the card */
+#copyEmail { max-width: 100%; }
+@media (max-width: 359px) {
+  #contact > div { padding: 28px 14px; }
+  #contact > div > div:last-child > * { padding-left: 14px; padding-right: 14px; font-size: 14px; max-width: 100%; }
+  #copyEmailText { font-size: 13px; }
+}
