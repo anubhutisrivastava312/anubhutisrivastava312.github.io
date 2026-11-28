@@ -16,13 +16,15 @@
 <script>
   (function(){var t;try{t=localStorage.getItem('theme')}catch(e){}
   if(t==='light'){document.documentElement.classList.remove('dark')}})();
-  (function(){var r=document.documentElement;if(!location.hash&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){r.classList.add('intro-on');setTimeout(function(){r.classList.remove('intro-on')},8000)}})();
+  (function(){var r=document.documentElement;r.classList.add('intro-on');try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}setTimeout(function(){r.classList.remove('intro-on')},8000)})();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=account_balance,account_tree,alternate_email,apps,architecture,arrow_downward,arrow_upward,assignment,bolt,build,calendar_month,check_circle,code_blocks,content_copy,conversion_path,dark_mode,dashboard,database,description,fact_check,factory,flag,folder_special,forum,groups,help,insights,light_mode,lightbulb,local_shipping,location_on,mail,mark_email_read,memory,menu,pause,person,play_arrow,query_stats,replay,rocket_launch,route,school,send,smartphone,speed,trending_down,troubleshoot,verified,web,work_history,workspace_premium&display=block" rel="stylesheet">
-<link href="styles.css?v=20261129" rel="stylesheet">
+<link href="styles.css?v=20261129b" rel="stylesheet">
+<style>.intro-on,.intro-on body{overflow:hidden}.intro-on #intro{display:flex;position:fixed;top:0;right:0;bottom:0;left:0;z-index:100;background:#08070f}</style>
+
 </head>
 <body class="bg-background font-sans text-body-md text-on-surface antialiased selection:bg-primary-container selection:text-white">
 
@@ -972,7 +974,10 @@
     if (!root.classList.contains('intro-on')) return;
     window.__introStop && setTimeout(window.__introStop, 900);
     intro.classList.add('out');
-    setTimeout(function(){ root.classList.remove('intro-on'); intro.remove(); afterIntro(); }, 900);
+    setTimeout(function(){ root.classList.remove('intro-on'); intro.remove();
+      var t = location.hash && document.getElementById(location.hash.slice(1));
+      if (t) t.scrollIntoView({behavior: 'instant', block: 'start'}); else window.scrollTo({top: 0, behavior: 'instant'});
+      afterIntro(); }, 900);
   }
   if (root.classList.contains('intro-on')) {
     
